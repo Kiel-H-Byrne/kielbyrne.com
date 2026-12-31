@@ -4,12 +4,7 @@ export default class Document extends NextDocument {
   render() {
     return (
       <Html lang="en" suppressHydrationWarning>
-        <Head title="Kiel H. Byrne">
-          <meta
-            name="description"
-            content="Personal Webpage for Kiel Hamilton Byrne"
-          />
-        </Head>
+        <Head />
         <body>
           <Main />
           <NextScript />
