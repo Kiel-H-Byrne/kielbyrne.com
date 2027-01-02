@@ -71,38 +71,6 @@ const Home: NextPage = () => {
         />
         <meta name="author" content="Kiel Hamilton Byrne" />
 
-        {/* Open Graph / Facebook */}
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.kielbyrne.com/" />
-        <meta
-          property="og:title"
-          content="Kiel H. Byrne | Frontend Developer • Systems &amp; Creative Problem Solver"
-        />
-        <meta
-          property="og:description"
-          content="Frontend Software Developer, systems consultant at TenK Solutions, and creative problem solver."
-        />
-        <meta
-          property="og:image"
-          content="https://www.kielbyrne.com/img/personas/code-ronin.png"
-        />
-
-        {/* Twitter */}
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://www.kielbyrne.com/" />
-        <meta
-          property="twitter:title"
-          content="Kiel H. Byrne | Frontend Developer • Systems &amp; Creative Problem Solver"
-        />
-        <meta
-          property="twitter:description"
-          content="Frontend Software Developer, systems consultant at TenK Solutions, and creative problem solver."
-        />
-        <meta
-          property="twitter:image"
-          content="https://www.kielbyrne.com/img/personas/code-ronin.png"
-        />
-
         {/* JSON-LD Schema */}
         <script
           type="application/ld+json"
